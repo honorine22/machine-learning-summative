@@ -8,6 +8,8 @@ import pandas as pd
 import uvicorn
 import os
 
+import utils.transport
+import utils.session
 # RUBRIC REQUIREMENT: Pydantic model with constraints and datatypes
 class EmploymentPredictionInput(BaseModel):
     """

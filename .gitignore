@@ -102,7 +102,6 @@ build/
 # =====================
 # IDE/Editor
 # =====================
-.vscode/
 .idea/
 *.iml
 *.ipr
@@ -124,3 +123,5 @@ build/
 *.jar
 *.dill
 
+config.bat
+node_modules
